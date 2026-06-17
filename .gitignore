@@ -1,0 +1,12 @@
+/.vscode/
+/exported_slides/
+/node_modules/
+*.log
+*.psd
+*.pptx
+*.ppt
+*.pdf
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
